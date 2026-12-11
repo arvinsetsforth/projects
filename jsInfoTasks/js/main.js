@@ -58,7 +58,9 @@ class Calculator{
         if(str[1] == '+') return parseInt(str[0]) + parseInt(str[2])
         if(str[1] == '-') return parseInt(str[0]) - parseInt(str[2])
     }
-    addMethod(name, func)
+    addMethod(name, func){
+        this.calculate
+    }
 }
 
 
